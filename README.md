@@ -333,14 +333,14 @@ Contributions are welcome! To contribute:
 
 ## 📞 Contact
 
-- **Email**: renad1132005@gmail.com
-- **GitHub**: [@renadaa113](https://github.com/renadaa113)
+- **Email**: eng.manar3li@gmail.com
+- **GitHub**: [@itsmanar03](https://github.com/itsmanar03)
 
 ---
 
 <div align="center">
   <sub>Built with ❤️ for IoT and Data Engineering</sub>
   <br>
-  <sub>© 2024 IoT Anomaly Detection System</sub>
+  <sub>© 2025 IoT Anomaly Detection System</sub>
 </div>
 ```
